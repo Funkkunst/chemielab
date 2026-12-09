@@ -332,7 +332,7 @@ window.LONG_VIDEOS = [
     "durationLabel": "4:20",
     "accent": "#6d4df6",
     "topic": "saeuren-basen",
-    "music": "Bossa Antigua",
+    "music": "BossaBossa",
     "chapters": [
       {
         "t": 0,
@@ -434,7 +434,7 @@ window.LONG_VIDEOS = [
     "durationLabel": "4:06",
     "accent": "#c2410c",
     "topic": "organik",
-    "music": "BossaBossa",
+    "music": "Casa Bossa Nova",
     "chapters": [
       {
         "t": 0,
@@ -604,7 +604,7 @@ window.DEEP_VIDEOS = [
     "durationLabel": "2:01",
     "accent": "#0d7d8c",
     "topic": "bindung",
-    "music": "Bossa Antigua",
+    "music": "BossaBossa",
     "chapters": [
       {
         "t": 0,
@@ -670,7 +670,7 @@ window.DEEP_VIDEOS = [
     "durationLabel": "2:09",
     "accent": "#e0562f",
     "topic": "redox",
-    "music": "BossaBossa",
+    "music": "Casa Bossa Nova",
     "chapters": [
       {
         "t": 0,
@@ -736,7 +736,7 @@ window.DEEP_VIDEOS = [
     "durationLabel": "2:08",
     "accent": "#6d4df6",
     "topic": "saeuren-basen",
-    "music": "Casa Bossa Nova",
+    "music": "BossaBossa",
     "chapters": [
       {
         "t": 0,
@@ -802,7 +802,7 @@ window.DEEP_VIDEOS = [
     "durationLabel": "2:00",
     "accent": "#e89a0c",
     "topic": "energie",
-    "music": "Bossa Antigua",
+    "music": "Casa Bossa Nova",
     "chapters": [
       {
         "t": 0,
@@ -1000,7 +1000,7 @@ window.DEEP_VIDEOS = [
     "durationLabel": "1:54",
     "accent": "#0f766e",
     "topic": "elektrochemie",
-    "music": "Bossa Antigua",
+    "music": "BossaBossa",
     "chapters": [
       {
         "t": 0,

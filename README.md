@@ -67,4 +67,6 @@ lizenziert unter [Creative Commons BY 4.0](https://creativecommons.org/licenses/
 - „Casa Bossa Nova“
 
 Die Tracks werden je Folge passend rotiert und als leiser Bett-Track unter die
-Sprecherstimme gemischt. Die Attribution steht auf jeder Filmseite.
+Sprecherstimme gemischt. „Bossa Antigua“ läuft nur in Folge 01 (Atombau), alle
+weiteren Folgen nutzen „BossaBossa“ oder „Casa Bossa Nova“. Die Attribution
+steht auf jeder Filmseite.

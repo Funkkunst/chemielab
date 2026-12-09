@@ -8,4 +8,6 @@ Verwendete Titel:
 - „Casa Bossa Nova“ – https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600012
 
 Die Tracks wurden für die ChemieLab-Lernfilme als leiser Hintergrund gemischt.
-Die Attribution steht auf jeder Filmseite und in der README.
+„Bossa Antigua“ wird nur in Folge 01 (Atombau) verwendet; die übrigen Folgen
+nutzen „BossaBossa“ oder „Casa Bossa Nova“. Die Attribution steht auf jeder
+Filmseite und in der README.

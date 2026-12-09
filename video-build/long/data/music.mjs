@@ -23,16 +23,16 @@ export const TRACK_BY_FILM = {
   atombau: "antigua",
   bindung: "bossabossa",
   redox: "casa",
-  saeuren: "antigua",
-  organik: "bossabossa",
+  saeuren: "bossabossa",
+  organik: "casa",
   "deep-pse": "casa",
-  "deep-ionen": "antigua",
-  "deep-redox": "bossabossa",
-  "deep-ph": "casa",
-  "deep-energie": "antigua",
+  "deep-ionen": "bossabossa",
+  "deep-redox": "casa",
+  "deep-ph": "bossabossa",
+  "deep-energie": "casa",
   "deep-organik": "bossabossa",
   "deep-mol": "casa",
-  "deep-elektro": "antigua",
+  "deep-elektro": "bossabossa",
   "deep-salzbildung": "casa"
 };
 

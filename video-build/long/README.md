@@ -37,7 +37,7 @@ Reveal-, Pop-, Draw- und Float-Animationen.
 ## Musik
 
 Die Filme nutzen Bossa-Nova-Tracks von Kevin MacLeod (incompetech.com),
-CC BY 4.0: „Bossa Antigua“, „BossaBossa“ und „Casa Bossa Nova“.
+CC BY 4.0: „Bossa Antigua“ (nur Folge 01), „BossaBossa“ und „Casa Bossa Nova“.
 Die Dateien liegen in `assets/` und werden in `build.mjs` je Film als
 Bett-Track unter die Stimme gemischt.
 
