@@ -1,0 +1,62 @@
+{
+  "film": "deep-redox",
+  "total": 129.02,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 14.386,
+      "audioStart": 0.22,
+      "audio": 13.746
+    },
+    {
+      "id": "s2",
+      "start": 14.386,
+      "duration": 14.943,
+      "audioStart": 14.606,
+      "audio": 14.303
+    },
+    {
+      "id": "s3",
+      "start": 29.329,
+      "duration": 18.194,
+      "audioStart": 29.549,
+      "audio": 17.554
+    },
+    {
+      "id": "s4",
+      "start": 47.523,
+      "duration": 18.426,
+      "audioStart": 47.743,
+      "audio": 17.786
+    },
+    {
+      "id": "s5",
+      "start": 65.949,
+      "duration": 15.965,
+      "audioStart": 66.169,
+      "audio": 15.325
+    },
+    {
+      "id": "s6",
+      "start": 81.914,
+      "duration": 18.241,
+      "audioStart": 82.134,
+      "audio": 17.601
+    },
+    {
+      "id": "s7",
+      "start": 100.155,
+      "duration": 15.315,
+      "audioStart": 100.375,
+      "audio": 14.675
+    },
+    {
+      "id": "s8",
+      "start": 115.47,
+      "duration": 13.55,
+      "audioStart": 115.69,
+      "audio": 12.91
+    }
+  ]
+}

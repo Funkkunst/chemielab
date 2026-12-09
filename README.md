@@ -6,6 +6,7 @@ Der komplette Chemie-Stoff der **Klasse 9 (G9)** als interaktive Lernseite – k
 
 - **8 Themen / 23 Lektionen** – Atombau & Periodensystem, chemische Bindung, Redox, Säuren & Basen, Energie, organische Chemie, chemisches Rechnen, Elektrochemie
 - **5 gerenderte Lernfilme** (ca. 3–4 Minuten pro Folge) mit Sprecher, Musik, Kapiteln und Transkript
+- **9 Prüfungstrainings** (2–3 Minuten) zu PSE, Ionen, Redoxgleichungen, pH, Energie, Organik, Mol, Elektrochemie und Salzbildung
 - **8 interaktive 60-Sekunden-Kurzclips** direkt im Browser
 - **Periodensystem** mit 29 Elementen, Schalenmodell und Steckbriefen
 - **Experimentlabor** mit 8 simulierten Versuchen
@@ -58,6 +59,12 @@ Die Seiten sind statisch und laufen auf GitHub Pages. Der Fortschritt bleibt aus
 
 ## Musik
 
-Die Lernfilme verwenden „Bossa Antigua“ von **Kevin MacLeod** (incompetech.com),
-lizenziert unter [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Die Musik wurde für alle fünf Folgen als leiser Bett-Track unter die Sprecherstimme gemischt.
+Die Lernfilme verwenden drei Bossa-Nova-Tracks von **Kevin MacLeod** (incompetech.com),
+lizenziert unter [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- „Bossa Antigua“
+- „BossaBossa“
+- „Casa Bossa Nova“
+
+Die Tracks werden je Folge passend rotiert und als leiser Bett-Track unter die
+Sprecherstimme gemischt. Die Attribution steht auf jeder Filmseite.

@@ -1,0 +1,83 @@
+{
+  "film": "deep-salzbildung",
+  "total": 211.885,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 18.101,
+      "audioStart": 0.22,
+      "audio": 17.461
+    },
+    {
+      "id": "s2",
+      "start": 18.101,
+      "duration": 17.173,
+      "audioStart": 18.321,
+      "audio": 16.533
+    },
+    {
+      "id": "s3",
+      "start": 35.274,
+      "duration": 20.052,
+      "audioStart": 35.494,
+      "audio": 19.412
+    },
+    {
+      "id": "s4",
+      "start": 55.326,
+      "duration": 19.866,
+      "audioStart": 55.546,
+      "audio": 19.226
+    },
+    {
+      "id": "s5",
+      "start": 75.192,
+      "duration": 17.869,
+      "audioStart": 75.412,
+      "audio": 17.229
+    },
+    {
+      "id": "s6",
+      "start": 93.061,
+      "duration": 17.451,
+      "audioStart": 93.281,
+      "audio": 16.811
+    },
+    {
+      "id": "s7",
+      "start": 110.512,
+      "duration": 31.94,
+      "audioStart": 110.732,
+      "audio": 31.3
+    },
+    {
+      "id": "s8",
+      "start": 142.452,
+      "duration": 20.191,
+      "audioStart": 142.672,
+      "audio": 19.551
+    },
+    {
+      "id": "s9",
+      "start": 162.643,
+      "duration": 20.702,
+      "audioStart": 162.863,
+      "audio": 20.062
+    },
+    {
+      "id": "s10",
+      "start": 183.345,
+      "duration": 16.987,
+      "audioStart": 183.565,
+      "audio": 16.347
+    },
+    {
+      "id": "s11",
+      "start": 200.332,
+      "duration": 11.553,
+      "audioStart": 200.552,
+      "audio": 10.913
+    }
+  ]
+}

@@ -8,7 +8,9 @@
 
   const D = window.CHEMIE;
   const FILMS = window.LONG_VIDEOS || [];
-  function filmOf(id) { return FILMS.find(function (f) { return f.id === id; }); }
+  const DEEP = window.DEEP_VIDEOS || [];
+  const ALL_FILMS = FILMS.concat(DEEP);
+  function filmOf(id) { return ALL_FILMS.find(function (f) { return f.id === id; }); }
   const $ = function (sel, root) { return (root || document).querySelector(sel); };
   const $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -668,18 +670,22 @@
   function filmCard(f) {
     const watched = !!Store.data.videos["film-" + f.id];
     const t = topicOf(f.topic);
-    return '<a class="film-card reveal" href="#/film/' + f.id + '" style="--topic:' + f.accent + '">' +
+    const isDeep = f.series === "deep";
+    const ep = isDeep
+      ? (f.episodeLabel ? "Prüfungstraining · " + f.episodeLabel : "Prüfungstraining " + String(f.episode).padStart(2, "0") + " / 08")
+      : "Folge " + String(f.episode).padStart(2, "0");
+    return '<a class="film-card reveal' + (isDeep ? " deep" : "") + '" href="#/film/' + f.id + '" style="--topic:' + f.accent + '">' +
       '<div class="film-poster" role="img" aria-label="Vorschaubild zum Lernfilm ' + esc(f.title) + '" style="background-image:url(\'' + f.poster + '\')">' +
         '<span class="film-play">' + icon("play") + "</span>" +
         '<span class="film-duration">' + f.durationLabel + "</span>" +
         (watched ? '<span class="poster-done">' + icon("check") + " gesehen</span>" : "") +
       "</div>" +
       '<div class="film-body">' +
-        '<span class="film-ep">Folge ' + String(f.episode).padStart(2, "0") + " · " + (t ? t.title : "Chemie") + "</span>" +
+        '<span class="film-ep">' + ep + " · " + (t ? t.title : "Chemie") + "</span>" +
         "<h3>" + f.title + "</h3>" +
         "<p>" + f.subtitle + "</p>" +
         '<div class="film-meta"><span>' + icon("video") + f.chapters.length + " Kapitel</span><span>" + icon("clock") + f.durationLabel + "</span></div>" +
-        '<span class="video-link">Film ansehen ' + icon("arrow") + "</span>" +
+        '<span class="video-link">' + (isDeep ? "Training ansehen" : "Film ansehen") + " " + icon("arrow") + "</span>" +
       "</div>" +
       "</a>";
   }
@@ -706,7 +712,7 @@
         "</div>" +
         '<div class="hero-stats">' +
           '<span><b data-count="' + lessonsCount + '">0</b> Lektionen</span>' +
-          '<span><b data-count="' + FILMS.length + '">0</b> Lernfilme</span>' +
+          '<span><b data-count="' + (FILMS.length + DEEP.length) + '">0</b> Lernvideos</span>' +
           '<span><b data-count="' + quizzes + '">0</b> Quizfragen</span>' +
           '<span><b data-count="' + D.elements.length + '">0</b> Elemente</span>' +
         "</div>" +
@@ -736,6 +742,7 @@
       '<div class="section-head"><div><p class="kicker">Lernfilme</p><h2>In vier Minuten <em>durch ein Thema.</em></h2></div><a class="text-link" href="#/videos">Alle Videos ' + icon("arrow") + "</a></div>" +
       '<div class="film-grid">' + FILMS.slice(0, 3).map(filmCard).join("") + "</div>" +
       '<a class="film-short-link reveal" href="#/videos">' + icon("play") + " Dazu 8 interaktive Kurzclips mit 60 Sekunden " + icon("arrow") + "</a>" +
+      '<div class="deep-banner reveal"><div><span class="kicker">Prüfungstraining</span><h3>Neun kurze Videos für die Klassenarbeit.</h3><p>PSE lesen, Ionen bilden, Redoxgleichungen, Salzbildung, pH, Energie, Organik, Mol und Elektrochemie – jeweils in 2–3 Minuten.</p></div><a class="btn btn-dark" href="#/videos">Trainings ansehen ' + icon("arrow") + "</a></div>" +
     "</div></section>" +
 
     '<section class="section"><div class="container tools-grid-wrap">' +
@@ -872,6 +879,7 @@
     const done = t.lessons.filter(function (l) { return (Store.data.lessons[t.id + "/" + l.id] || {}).done; }).length;
     const video = D.videos.find(function (v) { return v.topic === t.id; });
     const film = FILMS.find(function (f) { return f.topic === t.id; });
+    const deepFilms = DEEP.filter(function (f) { return f.topic === t.id; });
     const idx = D.topics.indexOf(t);
     const prev = D.topics[idx - 1], next = D.topics[idx + 1];
 
@@ -916,6 +924,9 @@
         '<div class="side-card"><h3>Das kannst du danach</h3><ul class="goal-list">' + t.goals.map(function (g) { return "<li>" + icon("check") + "<span>" + g + "</span></li>"; }).join("") + "</ul></div>" +
         (film ? '<a class="side-video" href="#/film/' + film.id + '" style="--topic:' + film.accent + '"><span class="side-video-play">' + icon("play") + '</span><div><small>Lernfilm · ' + film.durationLabel + '</small><b>' + film.title + "</b></div></a>" :
           video ? '<a class="side-video" href="#/video/' + video.id + '" style="--topic:' + video.accent + '"><span class="side-video-play">' + icon("play") + '</span><div><small>Passender Kurzclip</small><b>' + video.title + "</b></div></a>" : "") +
+        (deepFilms.length ? '<div class="side-deep-list">' + deepFilms.map(function (df) {
+          return '<a class="side-deep" href="#/film/' + df.id + '"><span class="sd-ico">' + icon("play") + '</span><span class="sd-txt"><small>Prüfungstraining · ' + df.durationLabel + "</small><b>" + df.title + "</b></span>" + icon("arrow") + "</a>";
+        }).join("") + "</div>" : "") +
         '<div class="side-card accent"><h3>Merksatz</h3><p>' + topicMotto(t.id) + "</p></div>" +
       "</aside>" +
     "</div></section>";
@@ -950,6 +961,7 @@
     const p = Store.lessonProgress(t.id, l.id);
     const video = D.videos.find(function (v) { return v.topic === t.id; });
     const film = FILMS.find(function (f) { return f.topic === t.id; });
+    const deepFilms = DEEP.filter(function (f) { return f.topic === t.id; });
 
     return '<section class="lesson-head" style="--topic:' + a.color + '"><div class="container">' +
       '<nav class="breadcrumb"><a href="#/themen">Themen</a><span>/</span><a href="#/thema/' + t.id + '">' + t.title + "</a><span>/</span><span>Lektion " + (idx + 1) + "</span></nav>" +
@@ -980,6 +992,9 @@
         '<div class="side-card sticky"><h3>In dieser Lektion</h3>' +
           '<ul class="toc">' + l.blocks.map(function (b) { return "<li>" + blockLabel(b) + "</li>"; }).join("") + "</ul>" +
           '<a class="btn btn-primary full" href="#/training?topic=' + t.id + '">' + icon("target") + " Training zu " + t.title + "</a>" +
+          (deepFilms.length ? '<div class="lesson-deep">' + deepFilms.map(function (df) {
+            return '<a class="lesson-deep-link" href="#/film/' + df.id + '">' + icon("play") + "<span>" + df.title + "</span>" + icon("arrow") + "</a>";
+          }).join("") + "</div>" : "") +
         "</div>" +
       "</aside>" +
     "</div></section>" +
@@ -1066,12 +1081,16 @@
 
   function viewVideos() {
     const watchedFilms = FILMS.filter(function (f) { return Store.data.videos["film-" + f.id]; }).length;
+    const watchedDeep = DEEP.filter(function (f) { return Store.data.videos["film-" + f.id]; }).length;
     const watchedClips = D.videos.filter(function (v) { return Store.data.videos[v.id]; }).length;
-    return pageHead("Lernvideos", "Fünf Filme, <em>ein Lehrplan.</em>", "Die kompletten G9-Themen als echte Lernfilme – 3 bis 4 Minuten pro Folge, mit Sprecher, Kapiteln und Transkript. Dazu acht interaktive 60-Sekunden-Clips für den schnellen Überblick.", '<div class="page-tags"><span>' + FILMS.length + " Lernfilme</span><span>ca. 21 Minuten</span><span>" + D.videos.length + " Kurzclips</span></div>") +
+    return pageHead("Lernvideos", "Fünf Filme, <em>neun Trainings.</em>", "Die kompletten G9-Themen als echte Lernfilme – dazu neun kurze Prüfungstrainings, die genau eine Fähigkeit in den Mittelpunkt stellen. Alles mit Sprecher, Kapiteln und Transkript.", '<div class="page-tags"><span>' + FILMS.length + " Lernfilme</span><span>" + DEEP.length + " Trainings</span><span>" + D.videos.length + " Kurzclips</span></div>") +
       '<section class="section tight"><div class="container">' +
         '<div class="section-head small"><div><p class="kicker">Lernfilme · 3–4 Minuten</p><h2>Der komplette Stoff, <em>en bloc.</em></h2></div><span class="video-count">' + watchedFilms + " / " + FILMS.length + " gesehen</span></div>" +
         '<div class="film-grid">' + FILMS.map(filmCard).join("") + "</div>" +
-        '<div class="film-info reveal">' + icon("speak") + "<div><b>Echte Videos, kein Mitlesen nötig</b><p>Jede Folge ist ein gerenderter Film mit deutscher Sprecherstimme, Bossa-Nova-Musik, Kapitelmarken und Transkript. Du kannst direkt in ein Kapitel springen – ideal zum Wiederholen vor der Klassenarbeit.</p><p class=\"music-credit\">Musik: „Bossa Antigua“ – Kevin MacLeod (incompetech.com), CC BY 4.0.</p></div></div>" +
+        '<div class="film-info reveal">' + icon("speak") + "<div><b>Echte Videos, kein Mitlesen nötig</b><p>Jede Folge ist ein gerenderter Film mit deutscher Sprecherstimme, Bossa-Nova-Musik, Kapitelmarken und Transkript. Du kannst direkt in ein Kapitel springen – ideal zum Wiederholen vor der Klassenarbeit.</p><p class=\"music-credit\">Musik: Kevin MacLeod (incompetech.com), CC BY 4.0 – je Folge eine andere Bossa-Nova-Nummer.</p></div></div>" +
+        '<div class="section-head small spaced"><div><p class="kicker">Prüfungstraining · 2–3 Minuten</p><h2>Ein Thema, <em>eine Aufgabe.</em></h2></div><span class="video-count">' + watchedDeep + " / " + DEEP.length + " gesehen</span></div>" +
+        '<p class="deep-intro reveal">Neun kompakte Trainings für die Aufgaben, die in der Klassenarbeit zählen: PSE lesen, Ionen bilden, Redoxgleichungen aufstellen, pH und Neutralisation, Energieprofile, Organik, Mol-Rechnen, Elektrochemie und Salzbildung. <a href="#/film/deep-salzbildung">Neu: Salzbildung &amp; Elektronenübergang – das Arbeitsblatt-Training.</a></p>' +
+        '<div class="film-grid deep-grid">' + DEEP.map(filmCard).join("") + "</div>" +
         '<div class="section-head small spaced"><div><p class="kicker">Kurzclips · 60 Sekunden</p><h2>Schnell <em>klick gemacht.</em></h2></div><span class="video-count">' + watchedClips + " / " + D.videos.length + " gesehen</span></div>" +
         '<div class="video-grid large">' + D.videos.map(videoCard).join("") + "</div>" +
         '<div class="video-hint reveal">' + icon("play") + "<div><b>So funktionieren die Kurzclips</b><p>Sie laufen direkt im Browser als animierte Erklärstrecke mit Untertiteln und optionaler Browser-Stimme. Perfekt für den Einstieg – die Langfassung findest du oben.</p></div></div>" +
@@ -1089,10 +1108,15 @@
     const watched = !!Store.data.videos["film-" + f.id];
     const chapters = f.chapters || [];
 
+    const isDeep = f.series === "deep";
+    const headKicker = isDeep
+      ? (f.episodeLabel ? "Prüfungstraining · " + f.episodeLabel : "Prüfungstraining · " + String(f.episode).padStart(2, "0") + " / 08")
+      : "Lernfilm · Folge " + String(f.episode).padStart(2, "0") + " / 05";
+
     return '<section class="section tight film-page" style="--topic:' + f.accent + '"><div class="container">' +
       '<nav class="breadcrumb"><a href="#/videos">Lernvideos</a><span>/</span><span>' + (t ? t.title : "Chemie") + "</span></nav>" +
       '<div class="film-head">' +
-        '<span class="kicker">Lernfilm · Folge ' + String(f.episode).padStart(2, "0") + " / 05</span>" +
+        '<span class="kicker">' + headKicker + "</span>" +
         "<h1>" + f.title + "</h1>" +
         '<p class="lead">' + f.subtitle + "</p>" +
         '<div class="page-tags"><span>' + f.durationLabel + " Laufzeit</span><span>" + chapters.length + " Kapitel</span><span>" + (t ? t.title : "Chemie") + "</span><span>Klasse 9 · G9</span></div>" +
@@ -1110,7 +1134,7 @@
           "</div>" +
           '<div class="film-about">' +
             '<h2>Worum es geht</h2><p>' + f.description + "</p>" +
-            '<p class="music-credit">Musik: „Bossa Antigua“ von Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700069" target="_blank" rel="noopener">incompetech.com</a>), lizenziert unter <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>' +
+            '<p class="music-credit">Musik: „' + (f.music || "Bossa Antigua") + '“ von Kevin MacLeod (<a href="https://incompetech.com" target="_blank" rel="noopener">incompetech.com</a>), lizenziert unter <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>' +
             '<div class="film-about-grid">' +
               '<div><span>Klasse</span><b>9 · Gymnasium G9</b></div>' +
               '<div><span>Länge</span><b>' + f.durationLabel + "</b></div>" +

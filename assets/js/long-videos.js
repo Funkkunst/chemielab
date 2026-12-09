@@ -2,7 +2,9 @@
 window.LONG_VIDEOS = [
   {
     "id": "atombau",
+    "series": "long",
     "episode": 1,
+    "episodeLabel": null,
     "title": "Atombau, Periodensystem & Isotope",
     "subtitle": "Der Bauplan der Welt – vom Kern bis zum PSE.",
     "description": "Alles, was du anfassen kannst, besteht aus Atomen. Sie sind so klein, dass eine Million von ihnen nebeneinander nur etwa null Komma eins Millimeter lang wären. In den nächsten vier Minuten lernst du, wie ein Atom aufgebaut ist, was Isotope sind und wie das Periodensystem funktioniert.",
@@ -12,6 +14,7 @@ window.LONG_VIDEOS = [
     "durationLabel": "4:10",
     "accent": "#0e9f6e",
     "topic": "atombau",
+    "music": "Bossa Antigua",
     "chapters": [
       {
         "t": 0,
@@ -107,7 +110,9 @@ window.LONG_VIDEOS = [
   },
   {
     "id": "bindung",
+    "series": "long",
     "episode": 2,
+    "episodeLabel": null,
     "title": "Ionen, Moleküle & Metalle",
     "subtitle": "Warum Salz hart, Wasser flüssig und Kupfer leitfähig ist.",
     "description": "Warum ist Salz hart und spröde, Wasser dagegen flüssig, und Kupfer leitet Strom? Die Antwort steckt in drei Bindungstypen: Ionenbindung, Elektronenpaarbindung und Metallbindung. In den nächsten vier Minuten lernst du, wie sie entstehen und woran du sie erkennst.",
@@ -117,6 +122,7 @@ window.LONG_VIDEOS = [
     "durationLabel": "3:59",
     "accent": "#0d7d8c",
     "topic": "bindung",
+    "music": "BossaBossa",
     "chapters": [
       {
         "t": 0,
@@ -206,7 +212,9 @@ window.LONG_VIDEOS = [
   },
   {
     "id": "redox",
+    "series": "long",
     "episode": 3,
+    "episodeLabel": null,
     "title": "Redox & Elektrochemie",
     "subtitle": "Elektronen wandern – vom Feuer bis zur Batterie.",
     "description": "Feuer, Rost, Fotosynthese und jede Batterie haben eines gemeinsam: Elektronen wandern. Solche Reaktionen heißen Redoxreaktionen. In den nächsten vier Minuten lernst du, wie du Oxidation und Reduktion erkennst, wie du Redoxgleichungen aufstellst und wie daraus Strom wird.",
@@ -216,6 +224,7 @@ window.LONG_VIDEOS = [
     "durationLabel": "4:26",
     "accent": "#e0562f",
     "topic": "redox",
+    "music": "Casa Bossa Nova",
     "chapters": [
       {
         "t": 0,
@@ -311,7 +320,9 @@ window.LONG_VIDEOS = [
   },
   {
     "id": "saeuren",
+    "series": "long",
     "episode": 4,
+    "episodeLabel": null,
     "title": "Säuren, Basen & Energie",
     "subtitle": "Vom pH-Wert zur Neutralisation – und was Reaktionen antreibt.",
     "description": "Säuren und Basen begegnen dir jeden Tag: im Essig, im Mineralwasser, in der Seife und im Magen. Mit dem pH-Wert kannst du ihre Stärke messen. Und mit einer Neutralisation wieder aufheben. Danach klären wir, warum manche Reaktionen Energie liefern und andere Energie brauchen.",
@@ -321,6 +332,7 @@ window.LONG_VIDEOS = [
     "durationLabel": "4:20",
     "accent": "#6d4df6",
     "topic": "saeuren-basen",
+    "music": "Bossa Antigua",
     "chapters": [
       {
         "t": 0,
@@ -410,7 +422,9 @@ window.LONG_VIDEOS = [
   },
   {
     "id": "organik",
+    "series": "long",
     "episode": 5,
+    "episodeLabel": null,
     "title": "Organische Chemie & Mol",
     "subtitle": "Kohlenstoffketten, Alkohole und die Rechnung hinter jeder Reaktion.",
     "description": "Kohlenstoff kann Ketten, Ringe und Verzweigungen bilden. Deshalb gibt es Millionen organischer Verbindungen. In den nächsten vier Minuten lernst du die wichtigsten Familien kennen: Alkane, Alkene und Alkohole. Danach rechnen wir mit dem Mol und der molaren Masse.",
@@ -420,6 +434,7 @@ window.LONG_VIDEOS = [
     "durationLabel": "4:06",
     "accent": "#c2410c",
     "topic": "organik",
+    "music": "BossaBossa",
     "chapters": [
       {
         "t": 0,
@@ -504,6 +519,620 @@ window.LONG_VIDEOS = [
         "label": "Weiterlernen",
         "title": "Jetzt du.",
         "text": "Willst du Organik und Rechnen selbst üben? Auf ChemieLab findest du Strukturformeln, Rechenbeispiele und Quizfragen mit Sofort-Feedback. Starte mit den Alkanen oder direkt mit dem Mol."
+      }
+    ]
+  }
+];
+window.DEEP_VIDEOS = [
+  {
+    "id": "deep-pse",
+    "series": "deep",
+    "episode": 1,
+    "episodeLabel": null,
+    "title": "Das Periodensystem lesen",
+    "subtitle": "Periode, Hauptgruppe, Valenzelektronen – in zwei Minuten.",
+    "description": "Das Periodensystem ist keine Liste zum Auswendiglernen. Es ist eine Landkarte. Wenn du weißt, wie man sie liest, kannst du die Eigenschaften eines Elements oft schon am Platz im PSE ablesen.",
+    "src": "assets/videos/deep-pse.mp4",
+    "poster": "assets/videos/deep-pse.jpg",
+    "duration": 115.089,
+    "durationLabel": "1:55",
+    "accent": "#0e9f6e",
+    "topic": "atombau",
+    "music": "Casa Bossa Nova",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "Das PSE – lesen.",
+        "text": "Das Periodensystem ist keine Liste zum Auswendiglernen. Es ist eine Landkarte. Wenn du weißt, wie man sie liest, kannst du die Eigenschaften eines Elements oft schon am Platz im PSE ablesen."
+      },
+      {
+        "t": 12.67,
+        "label": "Grundraster",
+        "title": "Periode und Hauptgruppe",
+        "text": "Die Zeilen heißen Perioden. Sie entsprechen der Zahl der besetzten Schalen. Die Spalten heißen Hauptgruppen. Die Gruppennummer entspricht der Zahl der Valenzelektronen auf der äußersten Schale."
+      },
+      {
+        "t": 24.82,
+        "label": "Beispiel",
+        "title": "Z = 11 – wo steht es?",
+        "text": "Natrium hat die Ordnungszahl elf. Seine Elektronen verteilen sich auf drei Schalen. Also steht es in der dritten Periode. Auf der äußersten Schale bleibt ein Elektron. Also gehört es zur ersten Hauptgruppe – und ist ein Metall."
+      },
+      {
+        "t": 39.44,
+        "label": "Merkhilfe",
+        "title": "So liest du ein Element",
+        "text": "Drei Blicke reichen. Erstens: In welcher Periode steht das Element? Das sagt dir die Zahl der Schalen. Zweitens: In welcher Hauptgruppe? Das sagt dir die Zahl der Valenzelektronen. Drittens: Steht es links oder rechts? Das sagt dir, ob es eher Metall oder Nichtmetall ist."
+      },
+      {
+        "t": 59.31,
+        "label": "Hauptgruppen",
+        "title": "Verwandte reagieren ähnlich",
+        "text": "Elemente einer Hauptgruppe haben gleich viele Valenzelektronen. Deshalb reagieren sie ähnlich. Alkalimetalle geben ein Elektron ab. Halogene nehmen eines auf. Edelgase haben bereits acht und reagieren kaum. Das ist der Kern des Periodensystems."
+      },
+      {
+        "t": 76.95,
+        "label": "Edelgasregel",
+        "title": "Edelgasregel",
+        "text": "Atome streben eine volle Außenschale an. Bei den meisten Elementen sind das acht Valenzelektronen. Helium ist die Ausnahme: Ihm reichen zwei. Diese Edelgasregel erklärt fast jede Reaktion im PSE."
+      },
+      {
+        "t": 91.33,
+        "label": "Zusammenfassung",
+        "title": "PSE in drei Sätzen",
+        "text": "Fasse zusammen: Die Periode entspricht den Schalen, die Hauptgruppe den Valenzelektronen. Elemente einer Gruppe reagieren ähnlich. Und die Edelgasregel erklärt, warum Atome überhaupt Bindungen eingehen."
+      },
+      {
+        "t": 104.33,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du das PSE selbst erkunden? Auf ChemieLab kannst du Elemente anklicken, Schalenmodelle sehen und dein Wissen im Quiz testen. Starte mit Atombau."
+      }
+    ]
+  },
+  {
+    "id": "deep-ionen",
+    "series": "deep",
+    "episode": 2,
+    "episodeLabel": null,
+    "title": "Ionen & Salze verstehen",
+    "subtitle": "Elektronenübergang, Ionengitter, Schmelzpunkt – in zwei Minuten.",
+    "description": "Kochsalz schmilzt erst bei achthundert Grad Celsius, ist spröde und leitet Strom nur gelöst. All das folgt aus einer einzigen Idee: Elektronen wandern von einem Atom zum anderen. Willkommen beim Prüfungstraining zur Ionenbindung.",
+    "src": "assets/videos/deep-ionen.mp4",
+    "poster": "assets/videos/deep-ionen.jpg",
+    "duration": 121.359,
+    "durationLabel": "2:01",
+    "accent": "#0d7d8c",
+    "topic": "bindung",
+    "music": "Bossa Antigua",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "Ionen – und Salze.",
+        "text": "Kochsalz schmilzt erst bei achthundert Grad Celsius, ist spröde und leitet Strom nur gelöst. All das folgt aus einer einzigen Idee: Elektronen wandern von einem Atom zum anderen. Willkommen beim Prüfungstraining zur Ionenbindung."
+      },
+      {
+        "t": 15.83,
+        "label": "Ionenbildung",
+        "title": "Natrium trifft Chlor",
+        "text": "Natrium hat ein Valenzelektron zu viel, Chlor eines zu wenig. Natrium gibt sein äußeres Elektron an Chlor ab. So entstehen zwei Ionen: positiv geladenes Natrium und negativ geladenes Chlorid."
+      },
+      {
+        "t": 30.49,
+        "label": "Ladungen",
+        "title": "Positiv und negativ",
+        "text": "Positiv geladene Ionen heißen Kationen, negativ geladene Anionen. Metalle geben Elektronen ab und werden positiv. Nichtmetalle nehmen Elektronen auf und werden negativ. Magnesium gibt zwei Elektronen ab, Sauerstoff nimmt zwei auf."
+      },
+      {
+        "t": 46.5,
+        "label": "Ionengitter",
+        "title": "Das Ionengitter",
+        "text": "Die entgegengesetzten Ladungen ziehen sich an. Es entsteht ein Ionengitter: Jedes Natrium-Ion ist von sechs Chlorid-Ionen umgeben und umgekehrt. Die Formel NaCl zeigt nur das Verhältnis eins zu eins."
+      },
+      {
+        "t": 61.49,
+        "label": "Eigenschaften",
+        "title": "Drei Eigenschaften, ein Grund",
+        "text": "Diese Struktur erklärt alles. Hoher Schmelzpunkt, weil das Gitter stark zusammenhält. Spröde, weil beim Verschieben gleich geladene Ionen aufeinandertreffen. Strom leitet Salz nur gelöst oder geschmolzen, wenn die Ionen beweglich sind."
+      },
+      {
+        "t": 76.67,
+        "label": "Formeln",
+        "title": "Welche Formel ist richtig?",
+        "text": "Die Summenformel folgt aus dem Ladungsausgleich. Natrium plus und Chlorid minus ergeben eins zu eins. Calcium ist zweifach positiv, also braucht es zwei Chlorid-Ionen. Aluminiumoxid braucht zwei Aluminium und drei Sauerstoff-Ionen."
+      },
+      {
+        "t": 93.19,
+        "label": "Zusammenfassung",
+        "title": "Ionen in drei Sätzen",
+        "text": "Fasse zusammen: Ionen entstehen durch Elektronenübergang. Sie bilden ein Gitter, kein einzelnes Molekül. Und daraus folgen die typischen Salzeigenschaften: hart, spröde, hoher Schmelzpunkt und Stromleitung nur im gelösten oder geschmolzenen Zustand."
+      },
+      {
+        "t": 110.22,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du Ionenformeln selbst üben? Auf ChemieLab findest du interaktive Beispiele, ein Salz-Quiz und das Experimentlabor. Starte mit der Ionenbindung."
+      }
+    ]
+  },
+  {
+    "id": "deep-redox",
+    "series": "deep",
+    "episode": 3,
+    "episodeLabel": null,
+    "title": "Redoxgleichungen aufstellen",
+    "subtitle": "Teilgleichungen, Elektronenausgleich, Koeffizienten – Schritt für Schritt.",
+    "description": "Redoxgleichungen sind bei Klassenarbeiten fast garantiert. Wer das Rezept beherrscht, verliert keine Punkte mehr. In den nächsten zwei Minuten gehen wir Schritt für Schritt durch – vom Elektronenübergang bis zur fertigen Gleichung.",
+    "src": "assets/videos/deep-redox.mp4",
+    "poster": "assets/videos/deep-redox.jpg",
+    "duration": 129.02,
+    "durationLabel": "2:09",
+    "accent": "#e0562f",
+    "topic": "redox",
+    "music": "BossaBossa",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "Redoxgleichungen – aufstellen.",
+        "text": "Redoxgleichungen sind bei Klassenarbeiten fast garantiert. Wer das Rezept beherrscht, verliert keine Punkte mehr. In den nächsten zwei Minuten gehen wir Schritt für Schritt durch – vom Elektronenübergang bis zur fertigen Gleichung."
+      },
+      {
+        "t": 14.39,
+        "label": "Grundlage",
+        "title": "Oxidation und Reduktion",
+        "text": "Jede Redoxreaktion besteht aus zwei Teilvorgängen. Oxidation heißt Elektronenabgabe, Reduktion heißt Elektronenaufnahme. Aluminium gibt drei Elektronen ab, Sauerstoff nimmt vier auf. Beides passiert gleichzeitig."
+      },
+      {
+        "t": 29.33,
+        "label": "Rezept",
+        "title": "Vier Schritte zur Gleichung",
+        "text": "Das Rezept hat vier Schritte. Erstens: Teilgleichungen für Oxidation und Reduktion. Zweitens: Elektronen mit Faktoren ausgleichen. Drittens: Beide Gleichungen addieren, dabei kürzen sich die Elektronen. Viertens: Atome und Ladungen prüfen."
+      },
+      {
+        "t": 47.52,
+        "label": "Beispiel",
+        "title": "Al + O₂ → Al₂O₃",
+        "text": "Nehmen wir Aluminium und Sauerstoff. Aluminium gibt drei Elektronen ab, Sauerstoff nimmt vier auf. Das kleinste gemeinsame Vielfache ist zwölf. Also viermal Aluminium und dreimal Sauerstoff. Addiert ergibt das vier Aluminium plus drei Sauerstoff zu zwei Aluminiumoxid."
+      },
+      {
+        "t": 65.95,
+        "label": "Beispiel",
+        "title": "Zn + HCl → ZnCl₂ + H₂",
+        "text": "Zink und Salzsäure: Zink gibt zwei Elektronen ab, zwei Wasserstoff-Ionen nehmen sie auf. Die Elektronen stimmen schon. Jetzt nur noch die Chlorid-Ionen ergänzen: zwei HCl, ein ZnCl₂ und ein Wasserstoffmolekül."
+      },
+      {
+        "t": 81.91,
+        "label": "Fehler",
+        "title": "So nicht",
+        "text": "Der häufigste Fehler ist eine unausgeglichene Gleichung. Aluminium plus Sauerstoff zu Aluminiumoxid sieht einfach aus, aber links steht ein Aluminium, rechts zwei. Erst die Koeffizienten vier, drei und zwei machen daraus eine korrekte Redoxgleichung."
+      },
+      {
+        "t": 100.16,
+        "label": "Zusammenfassung",
+        "title": "Redox in drei Sätzen",
+        "text": "Fasse zusammen: Teilgleichungen getrennt aufschreiben, Elektronen mit dem kleinsten gemeinsamen Vielfachen ausgleichen, addieren und am Ende Atome und Ladungen prüfen. Mit diesem Rezept stimmt jede Redoxgleichung."
+      },
+      {
+        "t": 115.47,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du selbst Redoxgleichungen aufstellen? Auf ChemieLab findest du Schritt-für-Schritt-Beispiele, Oxidationszahlen und Quizfragen mit Sofort-Feedback. Starte jetzt mit Redox."
+      }
+    ]
+  },
+  {
+    "id": "deep-ph",
+    "series": "deep",
+    "episode": 4,
+    "episodeLabel": null,
+    "title": "pH-Wert & Neutralisation",
+    "subtitle": "Die logarithmische Skala und der Weg zu Salz und Wasser.",
+    "description": "pH zwei oder pH drei? Klingt nach einem kleinen Unterschied, bedeutet aber zehnmal so viele Oxonium-Ionen. Und wenn eine Lösung zu sauer ist, kann man sie neutralisieren. Beides schauen wir uns jetzt an.",
+    "src": "assets/videos/deep-ph.mp4",
+    "poster": "assets/videos/deep-ph.jpg",
+    "duration": 128.326,
+    "durationLabel": "2:08",
+    "accent": "#6d4df6",
+    "topic": "saeuren-basen",
+    "music": "Casa Bossa Nova",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "pH-Wert – und Neutralisation.",
+        "text": "pH zwei oder pH drei? Klingt nach einem kleinen Unterschied, bedeutet aber zehnmal so viele Oxonium-Ionen. Und wenn eine Lösung zu sauer ist, kann man sie neutralisieren. Beides schauen wir uns jetzt an."
+      },
+      {
+        "t": 14.48,
+        "label": "Logarithmik",
+        "title": "Logarithmik",
+        "text": "Die pH-Skala ist logarithmisch. Eine Stufe Unterschied bedeutet Faktor zehn. pH drei hat also zehnmal so viele Oxonium-Ionen wie pH vier. Deshalb ist pH zwei deutlich stärker als pH drei, obwohl die Zahlen nur um eins differieren."
+      },
+      {
+        "t": 31.88,
+        "label": "Skala",
+        "title": "Sauer, neutral, basisch",
+        "text": "Die Skala reicht von null bis vierzehn. Sieben ist neutral, zum Beispiel reines Wasser. Zitronensaft liegt bei zwei Komma vier, Kaffee bei fünf. Seife ist mit neun basisch, Natronlauge mit dreizehn stark basisch."
+      },
+      {
+        "t": 47.01,
+        "label": "Neutralisation",
+        "title": "Salz und Wasser",
+        "text": "Gibt man eine Base zu einer Säure, reagieren die Oxonium-Ionen und Hydroxid-Ionen zu Wasser. Die übrigen Ionen bilden ein Salz. Bei Salzsäure und Natronlauge entsteht Natriumchlorid. Dabei wird Energie frei, die Lösung erwärmt sich."
+      },
+      {
+        "t": 63.77,
+        "label": "Salze",
+        "title": "Metall und Säurerest",
+        "text": "Welches Salz entsteht, verrät die Kombination. Salzsäure mit Natronlauge ergibt Natriumchlorid. Schwefelsäure mit Calciumhydroxid ergibt Calciumsulfat. Salpetersäure mit Kaliumhydroxid ergibt Kaliumnitrat. Der Name setzt sich aus Metall und Säurerest zusammen."
+      },
+      {
+        "t": 82.24,
+        "label": "Alltag",
+        "title": "Säure wird entschärft",
+        "text": "Im Alltag hilft Neutralisation ständig. Basische Tabletten neutralisieren überschüssige Magensäure. Zahnpasta schützt den Zahnschmelz vor Säuren. Und Kalk lässt sich mit Säure entfernen. Aber Vorsicht: Säure greift auch Marmor und Metall an."
+      },
+      {
+        "t": 99,
+        "label": "Zusammenfassung",
+        "title": "pH in drei Sätzen",
+        "text": "Fasse zusammen: Der pH-Wert ist logarithmisch, eine Stufe bedeutet Faktor zehn. Sieben ist neutral, darunter sauer, darüber basisch. Neutralisation bildet Salz und Wasser und ist exotherm."
+      },
+      {
+        "t": 113.57,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du pH-Werte und Neutralisation selbst üben? Auf ChemieLab findest du interaktive Erklärseiten, ein Labor mit Indikatoren und Quizfragen mit Sofort-Feedback. Starte mit Säuren und Basen."
+      }
+    ]
+  },
+  {
+    "id": "deep-energie",
+    "series": "deep",
+    "episode": 5,
+    "episodeLabel": null,
+    "title": "Energieprofile & Katalyse",
+    "subtitle": "Exotherm, endotherm und die Hürde vor jeder Reaktion.",
+    "description": "Manche Reaktionen werden heiß, andere kühlen ab. Und fast jede braucht eine Startenergie. In den nächsten zwei Minuten lernst du, Energieprofile zu lesen und die Rolle eines Katalysators sicher zu erklären.",
+    "src": "assets/videos/deep-energie.mp4",
+    "poster": "assets/videos/deep-energie.jpg",
+    "duration": 119.503,
+    "durationLabel": "2:00",
+    "accent": "#e89a0c",
+    "topic": "energie",
+    "music": "Bossa Antigua",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "Energie – und Katalyse.",
+        "text": "Manche Reaktionen werden heiß, andere kühlen ab. Und fast jede braucht eine Startenergie. In den nächsten zwei Minuten lernst du, Energieprofile zu lesen und die Rolle eines Katalysators sicher zu erklären."
+      },
+      {
+        "t": 13.18,
+        "label": "Exotherm",
+        "title": "Exotherm",
+        "text": "Bei einer exothermen Reaktion liegen die Produkte energetisch tiefer als die Edukte. Die Differenz wird als Wärme frei. Die Umgebung erwärmt sich. Im Energieprofil zeigt sich das als nach unten führender Kurvenverlauf."
+      },
+      {
+        "t": 27.61,
+        "label": "Endotherm",
+        "title": "Endotherm",
+        "text": "Bei einer endothermen Reaktion liegen die Produkte höher als die Edukte. Es muss Energie zugeführt werden. Die Umgebung kühlt ab. Fotosynthese und Elektrolyse sind typische Beispiele."
+      },
+      {
+        "t": 40.47,
+        "label": "Katalyse",
+        "title": "Katalysator",
+        "text": "Jede Reaktion muss eine Hürde überwinden: die Aktivierungsenergie. Ein Katalysator senkt diese Hürde. Er bietet einen leichteren Weg. Dadurch läuft die Reaktion schneller. Die Energiebilanz bleibt aber gleich, und der Katalysator wird nicht verbraucht."
+      },
+      {
+        "t": 57.45,
+        "label": "Anwendung",
+        "title": "Beschleuniger",
+        "text": "Katalysatoren sind überall. Der Katalysator im Auto wandelt Schadstoffe um. Enzyme im Körper spalten Nährstoffe. Und bei der Haber-Bosch-Synthese entsteht mit einem Eisenkatalysator Ammoniak für Düngemittel. Die Energieausbeute bleibt dabei gleich."
+      },
+      {
+        "t": 74.67,
+        "label": "Merksatz",
+        "title": "Hürde und Bilanz",
+        "text": "Verwechsle nicht Aktivierungsenergie und Energiebilanz. Die Aktivierungsenergie ist die Startenergie, die Hürde. Der Katalysator senkt sie. Die Enthalpie, also die Energiebilanz zwischen Edukten und Produkten, bleibt gleich. Der Katalysator ändert den Weg, nicht das Ziel."
+      },
+      {
+        "t": 93.14,
+        "label": "Zusammenfassung",
+        "title": "Energie in drei Sätzen",
+        "text": "Fasse zusammen: Exotherm bedeutet Energieabgabe, endotherm Energieaufnahme. Die Aktivierungsenergie ist die Hürde. Ein Katalysator senkt sie, beschleunigt die Reaktion und wird dabei nicht verbraucht."
+      },
+      {
+        "t": 108.55,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du Energieprofile selbst lesen? Auf ChemieLab findest du Erklärseiten, Quizfragen und eine Klassenarbeitssimulation. Starte mit Energie und Katalyse."
+      }
+    ]
+  },
+  {
+    "id": "deep-organik",
+    "series": "deep",
+    "episode": 6,
+    "episodeLabel": null,
+    "title": "Alkane, Alkene, Alkohole",
+    "subtitle": "Drei Familien, ein entscheidender Unterschied.",
+    "description": "Alkane, Alkene, Alkohole: Drei Familien, die in jeder Klassenarbeit vorkommen. Der Unterschied steckt in der Bindung und in einer funktionellen Gruppe. Wenn du ihn einmal verstanden hast, kannst du viele Verbindungen sicher einordnen.",
+    "src": "assets/videos/deep-organik.mp4",
+    "poster": "assets/videos/deep-organik.jpg",
+    "duration": 120.756,
+    "durationLabel": "2:01",
+    "accent": "#c2410c",
+    "topic": "organik",
+    "music": "BossaBossa",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "Drei Familien – der Organik.",
+        "text": "Alkane, Alkene, Alkohole: Drei Familien, die in jeder Klassenarbeit vorkommen. Der Unterschied steckt in der Bindung und in einer funktionellen Gruppe. Wenn du ihn einmal verstanden hast, kannst du viele Verbindungen sicher einordnen."
+      },
+      {
+        "t": 15.5,
+        "label": "Alkane",
+        "title": "Nur Einfachbindungen",
+        "text": "Alkane enthalten nur Einfachbindungen. Jedes Kohlenstoffatom hat bereits vier Bindungen, deshalb heißen sie gesättigt. Sie folgen der Formel C n H zwei n plus zwei. Methan, Ethan und Propan bilden die homologe Reihe."
+      },
+      {
+        "t": 32.07,
+        "label": "Alkene",
+        "title": "Die Doppelbindung",
+        "text": "Alkene haben eine Doppelbindung. Sie sind ungesättigt, weil weitere Atome addiert werden können. Ethen hat die Formel C zwei H vier. Eine braune Bromlösung wird von Alkenen entfärbt – das ist der typische Nachweis für eine Doppelbindung."
+      },
+      {
+        "t": 47.29,
+        "label": "Alkohole",
+        "title": "Ethanol",
+        "text": "Ersetzt man ein Wasserstoffatom durch eine Hydroxylgruppe, entsteht ein Alkohol. Die OH-Gruppe bestimmt die Eigenschaften. Ethanol ist der bekannteste Vertreter. Methanol ist dagegen schon in kleinen Mengen lebensgefährlich."
+      },
+      {
+        "t": 62.14,
+        "label": "Vergleich",
+        "title": "Die drei Familien",
+        "text": "Damit hast du den Überblick. Alkane erkennt man an der Einfachbindung und der Formel C n H zwei n plus zwei. Alkene an der Doppelbindung und am Bromwasser-Nachweis. Alkohole an der OH-Gruppe, die Wasserstoffbrücken bildet."
+      },
+      {
+        "t": 77.36,
+        "label": "Alltag",
+        "title": "Organik im Alltag",
+        "text": "Organik ist Alltag. Erdgas ist vor allem Methan. Polyethylen entsteht aus Ethen und steckt in Folien und Flaschen. Ethanol nutzt man als Lösungsmittel und Desinfektionsmittel. Aber Vorsicht: Alkohol ist ein Nervengift."
+      },
+      {
+        "t": 93.61,
+        "label": "Zusammenfassung",
+        "title": "Organik in drei Sätzen",
+        "text": "Fasse zusammen: Alkane sind gesättigt und folgen C n H zwei n plus zwei. Alkene haben eine Doppelbindung und entfärben Bromwasser. Alkohole tragen eine OH-Gruppe. Die funktionelle Gruppe entscheidet über die Eigenschaften."
+      },
+      {
+        "t": 109.71,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du Strukturformeln selbst zeichnen? Auf ChemieLab findest du interaktive Beispiele, den Bromwasser-Nachweis und Quizfragen. Starte mit den Alkanen."
+      }
+    ]
+  },
+  {
+    "id": "deep-mol",
+    "series": "deep",
+    "episode": 7,
+    "episodeLabel": null,
+    "title": "Mol & Stöchiometrie",
+    "subtitle": "Von der Waage zur Teilchenzahl – und zurück.",
+    "description": "Ein einzelnes Atom kann man nicht wiegen. Deshalb rechnet die Chemie mit dem Mol. Es verbindet die Teilchenebene mit der Waage im Labor. Wer die drei Grundformeln beherrscht, löst fast jede Rechenaufgabe der neunten Klasse.",
+    "src": "assets/videos/deep-mol.mp4",
+    "poster": "assets/videos/deep-mol.jpg",
+    "duration": 116.389,
+    "durationLabel": "1:56",
+    "accent": "#2b46f5",
+    "topic": "rechnen",
+    "music": "Casa Bossa Nova",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "Mol – und Rechnen.",
+        "text": "Ein einzelnes Atom kann man nicht wiegen. Deshalb rechnet die Chemie mit dem Mol. Es verbindet die Teilchenebene mit der Waage im Labor. Wer die drei Grundformeln beherrscht, löst fast jede Rechenaufgabe der neunten Klasse."
+      },
+      {
+        "t": 14.2,
+        "label": "Avogadro",
+        "title": "Avogadro",
+        "text": "Ein Mol enthält immer sechs Komma null zwei zwei mal zehn hoch dreiundzwanzig Teilchen. Diese Zahl heißt Avogadro-Konstante. Sie ist so groß, dass man sie nicht zählen kann – aber sie macht Stoffmengen vergleichbar."
+      },
+      {
+        "t": 27.8,
+        "label": "Formeln",
+        "title": "n, m, M, c",
+        "text": "Drei Formeln reichen. Stoffmenge ist Teilchenzahl durch Avogadro-Konstante. Stoffmenge ist auch Masse durch molare Masse. Und Konzentration ist Stoffmenge durch Volumen. Mit diesen drei Gleichungen kommst du durch jede Aufgabe."
+      },
+      {
+        "t": 42.88,
+        "label": "Beispiel",
+        "title": "M von H₂O",
+        "text": "Die molare Masse berechnest du aus dem Periodensystem. Wasser hat zwei Wasserstoffatome mit je einem Gramm pro Mol und ein Sauerstoffatom mit sechzehn. Zusammen sind das achtzehn Gramm pro Mol. Ein Mol Wasser wiegt also achtzehn Gramm."
+      },
+      {
+        "t": 58.43,
+        "label": "Stöchiometrie",
+        "title": "8 g Wasserstoff verbrennen",
+        "text": "Acht Gramm Wasserstoff sollen verbrennen. Wasserstoff hat zwei Gramm pro Mol, also vier Mol. Laut Gleichung entstehen aus zwei Mol Wasserstoff zwei Mol Wasser. Das Verhältnis ist eins zu eins. Vier Mol Wasser wiegen zweiundsiebzig Gramm."
+      },
+      {
+        "t": 73.93,
+        "label": "Lösungen",
+        "title": "Wie viel steckt im Liter?",
+        "text": "In Lösungen rechnest du mit der Konzentration c. Sie ist Stoffmenge geteilt durch Volumen. Eine null Komma eins molare Lösung enthält null Komma eins Mol Stoff pro Liter. Bei Gasen hilft das molare Volumen von zweiundzwanzig Komma vier Litern pro Mol."
+      },
+      {
+        "t": 90.64,
+        "label": "Zusammenfassung",
+        "title": "Rechnen in drei Sätzen",
+        "text": "Fasse zusammen: Ein Mol enthält sechs Komma null zwei zwei mal zehn hoch dreiundzwanzig Teilchen. Die Stoffmenge ist Masse durch molare Masse. Und die Reaktionsgleichung liefert das Verhältnis, mit dem du auf das Produkt kommst."
+      },
+      {
+        "t": 105.67,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du Rechenaufgaben selbst lösen? Auf ChemieLab findest du Schritt-für-Schritt-Beispiele, Formeln und Quizfragen mit Sofort-Feedback. Starte mit dem Mol."
+      }
+    ]
+  },
+  {
+    "id": "deep-elektro",
+    "series": "deep",
+    "episode": 8,
+    "episodeLabel": null,
+    "title": "Galvanische Zelle & Elektrolyse",
+    "subtitle": "Wie Redox zu Strom wird – und wie Strom Redox erzwingt.",
+    "description": "Jede Batterie ist eine kontrollierte Redoxreaktion. Und jede Elektrolyse ist eine Redoxreaktion, die mit Strom erzwungen wird. In den nächsten zwei Minuten lernst du beide Richtungen und die wichtigsten Begriffe.",
+    "src": "assets/videos/deep-elektro.mp4",
+    "poster": "assets/videos/deep-elektro.jpg",
+    "duration": 113.65,
+    "durationLabel": "1:54",
+    "accent": "#0f766e",
+    "topic": "elektrochemie",
+    "music": "Bossa Antigua",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "Strom aus – Redox.",
+        "text": "Jede Batterie ist eine kontrollierte Redoxreaktion. Und jede Elektrolyse ist eine Redoxreaktion, die mit Strom erzwungen wird. In den nächsten zwei Minuten lernst du beide Richtungen und die wichtigsten Begriffe."
+      },
+      {
+        "t": 14.2,
+        "label": "Galvanische Zelle",
+        "title": "Das Daniell-Element",
+        "text": "Im Daniell-Element tauchen Zink und Kupfer in Salzlösungen. Zink ist unedler und gibt Elektronen ab. Die Elektronen fließen über einen Draht zum Kupfer. Dort nehmen Kupfer-Ionen sie auf. Chemische Energie wird zu elektrischer Energie."
+      },
+      {
+        "t": 29.75,
+        "label": "Spannung",
+        "title": "Die Zellspannung",
+        "text": "Die Spannung ergibt sich aus den Standardpotenzialen. Kupfer hat plus null Komma drei vier Volt, Zink minus null Komma sieben sechs. Die Differenz ist eins Komma eins null Volt. Je größer der Unterschied, desto mehr Spannung."
+      },
+      {
+        "t": 43.99,
+        "label": "Elektrolyse",
+        "title": "Die Umkehrung",
+        "text": "Bei der Elektrolyse wird die Redoxreaktion mit Strom erzwungen. Sie ist die Umkehrung der galvanischen Zelle. Bei Wasser entsteht am Minuspol Wasserstoff und am Pluspol Sauerstoff, im Volumenverhältnis zwei zu eins."
+      },
+      {
+        "t": 58.05,
+        "label": "Vergleich",
+        "title": "Zelle und Elektrolyse",
+        "text": "Beide Systeme gehorchen derselben Regel: An der Anode läuft die Oxidation, an der Kathode die Reduktion. Der Unterschied ist die Energierichtung. Die galvanische Zelle liefert Strom. Die Elektrolyse verbraucht Strom."
+      },
+      {
+        "t": 72.86,
+        "label": "Anwendung",
+        "title": "Wofür braucht man das?",
+        "text": "Elektrochemie ist Technik von morgen. Mit überschüssigem Windstrom lässt sich Wasserstoff erzeugen und später wieder in Energie umwandeln. Beim Galvanisieren schützt eine dünne Metallschicht vor Rost. Und Aluminium wird erst durch Elektrolyse wirtschaftlich gewinnbar."
+      },
+      {
+        "t": 89.2,
+        "label": "Zusammenfassung",
+        "title": "Elektro in drei Sätzen",
+        "text": "Fasse zusammen: An der Anode wird oxidiert, an der Kathode reduziert. Die galvanische Zelle liefert Strom, die Elektrolyse braucht Strom. Und die Spannung ist die Differenz der Standardpotenziale."
+      },
+      {
+        "t": 102.89,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du Elektrochemie selbst verstehen? Auf ChemieLab findest du Erklärseiten, ein Labor mit Elektrolyse und Quizfragen. Starte mit der galvanischen Zelle."
+      }
+    ]
+  },
+  {
+    "id": "deep-salzbildung",
+    "series": "deep",
+    "episode": 9,
+    "episodeLabel": "EXTRA",
+    "title": "Salzbildung & Elektronenübergang",
+    "subtitle": "Teilgleichungen, Elektronenausgleich und Gesamtgleichung – wie im Arbeitsblatt.",
+    "description": "Salzbildung ist eine der wichtigsten Reaktionen der Mittelstufe. Ein Metallatom gibt Elektronen ab, ein Nichtmetallatom nimmt sie auf. In den nächsten zweieinhalb Minuten lernst du, wie du jede Teilgleichung und jede Gesamtgleichung sicher aufstellst – genau wie im Arbeitsblatt.",
+    "src": "assets/videos/deep-salzbildung.mp4",
+    "poster": "assets/videos/deep-salzbildung.jpg",
+    "duration": 211.885,
+    "durationLabel": "3:32",
+    "accent": "#0d7d8c",
+    "topic": "bindung",
+    "music": "Casa Bossa Nova",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Einstieg",
+        "title": "Salzbildung – verstehen.",
+        "text": "Salzbildung ist eine der wichtigsten Reaktionen der Mittelstufe. Ein Metallatom gibt Elektronen ab, ein Nichtmetallatom nimmt sie auf. In den nächsten zweieinhalb Minuten lernst du, wie du jede Teilgleichung und jede Gesamtgleichung sicher aufstellst – genau wie im Arbeitsblatt."
+      },
+      {
+        "t": 18.1,
+        "label": "Kationen",
+        "title": "So entstehen Kationen",
+        "text": "Metalle geben ihre Valenzelektronen ab. Lithium, Natrium und Kalium geben ein Elektron ab und werden einfach positiv. Magnesium und Calcium geben zwei Elektronen ab, Aluminium drei. So erreichen sie die Edelgaskonfiguration und bilden Kationen."
+      },
+      {
+        "t": 35.27,
+        "label": "Anionen",
+        "title": "So entstehen Anionen",
+        "text": "Nichtmetalle nehmen Elektronen auf. Schwefel braucht zwei Elektronen, Phosphor drei. Bei molekularen Nichtmetallen musst du aufpassen: Brom zwei und Chlor zwei bilden zwei Ionen und brauchen zwei Elektronen. Sauerstoff zwei braucht vier, Stickstoff zwei sogar sechs."
+      },
+      {
+        "t": 55.33,
+        "label": "Elektronenausgleich",
+        "title": "Elektronen müssen gleich sein",
+        "text": "Jetzt kommt die goldene Regel: Die Anzahl der abgegebenen Elektronen muss gleich der Anzahl der aufgenommenen sein. Kalium gibt ein Elektron ab, Chlor zwei pro Molekül. Also brauchst du zwei Kaliumatome. Damit lautet die Gesamtgleichung zwei K plus Cl zwei zu zwei KCl."
+      },
+      {
+        "t": 75.19,
+        "label": "Beispiel",
+        "title": "2 Na + F₂",
+        "text": "Natrium und Fluor. Natrium gibt ein Elektron ab, Fluor zwei pro Molekül. Also brauchst du zwei Natriumatome. Die Gesamtgleichung lautet zwei Na plus F zwei zu zwei NaF. Natriumfluorid ist ein Salz aus Natrium-Ionen und Fluorid-Ionen."
+      },
+      {
+        "t": 93.06,
+        "label": "Beispiel",
+        "title": "4 Al + 3 O₂",
+        "text": "Aluminium gibt drei Elektronen ab, Sauerstoff nimmt vier auf. Das kleinste gemeinsame Vielfache ist zwölf. Also viermal Aluminium und dreimal Sauerstoff. Es entstehen zwei Aluminiumoxid. Pro Formel brauchst du zwei Aluminium-Ionen und drei Oxid-Ionen."
+      },
+      {
+        "t": 110.51,
+        "label": "Arbeitsblatt",
+        "title": "Sechs Salze, ein Muster",
+        "text": "Für die Tabelle gehst du immer gleich vor: Ladungen bestimmen, Elektronen ausgleichen, Koeffizienten einsetzen. Magnesium und Iod ergeben MgI zwei. Eisen gibt drei Elektronen ab, also zwei Fe plus drei Cl zwei zu zwei FeCl drei. Kupfer gibt zwei Elektronen ab, Stickstoff nimmt sechs auf: drei Cu plus N zwei zu Cu drei N zwei. Lithium und Phosphor ergeben Li drei P."
+      },
+      {
+        "t": 142.45,
+        "label": "Rezept",
+        "title": "So gehst du vor",
+        "text": "Das Rezept hat vier Schritte. Erstens: Ionenladung aus der Hauptgruppe bestimmen. Zweitens: Teilgleichungen für Metall und Nichtmetall aufschreiben. Drittens: Elektronen mit dem kleinsten gemeinsamen Vielfachen ausgleichen. Viertens: Gesamtgleichung prüfen, ob Atome und Ladungen stimmen."
+      },
+      {
+        "t": 162.64,
+        "label": "Kontrolle",
+        "title": "Darauf achten Lehrkräfte",
+        "text": "Der klassische Fehler ist eine unausgeglichene Gleichung. Na plus Cl zwei zu NaCl sieht einfach aus, aber links stehen zwei Chloratome, rechts nur eines. Erst zwei Na plus Cl zwei zu zwei NaCl ist korrekt. Zähle am Ende immer Atome und Ladungen auf beiden Seiten."
+      },
+      {
+        "t": 183.34,
+        "label": "Zusammenfassung",
+        "title": "Salzbildung in drei Sätzen",
+        "text": "Fasse zusammen: Metalle geben Elektronen ab und werden zu Kationen. Nichtmetalle nehmen Elektronen auf und werden zu Anionen. Der Elektronenausgleich bestimmt die Koeffizienten der Gesamtgleichung. Damit kannst du jedes Arbeitsblatt zur Salzbildung sicher lösen."
+      },
+      {
+        "t": 200.33,
+        "label": "Weiterlernen",
+        "title": "Jetzt du.",
+        "text": "Willst du Salzbildung selbst üben? Auf ChemieLab findest du interaktive Beispiele, Ionenformeln und Quizfragen mit Sofort-Feedback. Starte mit der Ionenbindung."
       }
     ]
   }

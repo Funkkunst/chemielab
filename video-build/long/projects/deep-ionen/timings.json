@@ -1,0 +1,62 @@
+{
+  "film": "deep-ionen",
+  "total": 121.359,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 15.826,
+      "audioStart": 0.22,
+      "audio": 15.186
+    },
+    {
+      "id": "s2",
+      "start": 15.826,
+      "duration": 14.665,
+      "audioStart": 16.046,
+      "audio": 14.025
+    },
+    {
+      "id": "s3",
+      "start": 30.491,
+      "duration": 16.012,
+      "audioStart": 30.711,
+      "audio": 15.372
+    },
+    {
+      "id": "s4",
+      "start": 46.503,
+      "duration": 14.99,
+      "audioStart": 46.723,
+      "audio": 14.35
+    },
+    {
+      "id": "s5",
+      "start": 61.493,
+      "duration": 15.176,
+      "audioStart": 61.713,
+      "audio": 14.536
+    },
+    {
+      "id": "s6",
+      "start": 76.669,
+      "duration": 16.522,
+      "audioStart": 76.889,
+      "audio": 15.882
+    },
+    {
+      "id": "s7",
+      "start": 93.191,
+      "duration": 17.033,
+      "audioStart": 93.411,
+      "audio": 16.393
+    },
+    {
+      "id": "s8",
+      "start": 110.224,
+      "duration": 11.135,
+      "audioStart": 110.444,
+      "audio": 10.495
+    }
+  ]
+}

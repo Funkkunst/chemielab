@@ -1,6 +1,6 @@
 # ChemieLab – Lernfilme (HyperFrames)
 
-Fünf gerenderte Lernfilme für Klasse 9 (G9), je ca. 4 Minuten.
+Fünf lange Lernfilme (ca. 4 Minuten) plus neun Prüfungstrainings (2–3 Minuten) für Klasse 9 (G9).
 
 ## Pipeline
 
@@ -36,9 +36,10 @@ Reveal-, Pop-, Draw- und Float-Animationen.
 
 ## Musik
 
-Die Filme nutzen „Bossa Antigua“ von Kevin MacLeod (incompetech.com),
-CC BY 4.0. Die Datei liegt in `assets/bossa-antigua.mp3` und wird in
-`build.mjs` als Bett-Track unter die Stimme gemischt.
+Die Filme nutzen Bossa-Nova-Tracks von Kevin MacLeod (incompetech.com),
+CC BY 4.0: „Bossa Antigua“, „BossaBossa“ und „Casa Bossa Nova“.
+Die Dateien liegen in `assets/` und werden in `build.mjs` je Film als
+Bett-Track unter die Stimme gemischt.
 
 Die Sprechertexte stehen in `narr`; die Szenendauer wird nach der TTS-Erzeugung
 aus der MP3-Länge berechnet.

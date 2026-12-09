@@ -3,6 +3,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { films } from "../data/index.mjs";
+import { trackForFilm } from "../data/music.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const LONG = path.resolve(HERE, "..");
@@ -11,12 +12,13 @@ const BUILD = path.join(LONG, "build");
 const PROJECTS = path.join(LONG, "projects");
 const OUT = path.join(ROOT, "assets", "videos");
 const TMP = path.join(BUILD, "remix");
-const MUSIC = path.join(LONG, "assets", "bossa-antigua.mp3");
-const MUSIC_VOLUME = 0.38;
 
 fs.mkdirSync(TMP, { recursive: true });
 
 for (const film of films) {
+  const track = trackForFilm(film.id);
+  const MUSIC = path.join(LONG, "assets", track.file);
+  const MUSIC_VOLUME = track.mix;
   const timings = JSON.parse(fs.readFileSync(path.join(PROJECTS, film.id, "timings.json"), "utf8"));
   const video = path.join(OUT, film.id + ".mp4");
   if (!fs.existsSync(video)) throw new Error("missing video " + video);

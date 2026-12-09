@@ -1,8 +1,11 @@
-Musik: „Bossa Antigua“
-Komponist: Kevin MacLeod (https://incompetech.com)
-Quelle: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700069
+Musik: Bossa-Nova-Tracks von Kevin MacLeod (https://incompetech.com)
 Lizenz: Creative Commons Attribution 4.0 International (CC BY 4.0)
 https://creativecommons.org/licenses/by/4.0/
 
-Verwendet als leiser Hintergrund-Track in den fünf ChemieLab-Lernfilmen.
+Verwendete Titel:
+- „Bossa Antigua“  – https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700069
+- „BossaBossa“     – https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600055
+- „Casa Bossa Nova“ – https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600012
+
+Die Tracks wurden für die ChemieLab-Lernfilme als leiser Hintergrund gemischt.
 Die Attribution steht auf jeder Filmseite und in der README.

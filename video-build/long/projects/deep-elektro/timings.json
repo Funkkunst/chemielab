@@ -1,0 +1,62 @@
+{
+  "film": "deep-elektro",
+  "total": 113.65,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 14.2,
+      "audioStart": 0.22,
+      "audio": 13.56
+    },
+    {
+      "id": "s2",
+      "start": 14.2,
+      "duration": 15.547,
+      "audioStart": 14.42,
+      "audio": 14.907
+    },
+    {
+      "id": "s3",
+      "start": 29.747,
+      "duration": 14.247,
+      "audioStart": 29.967,
+      "audio": 13.607
+    },
+    {
+      "id": "s4",
+      "start": 43.994,
+      "duration": 14.061,
+      "audioStart": 44.214,
+      "audio": 13.421
+    },
+    {
+      "id": "s5",
+      "start": 58.055,
+      "duration": 14.804,
+      "audioStart": 58.275,
+      "audio": 14.164
+    },
+    {
+      "id": "s6",
+      "start": 72.859,
+      "duration": 16.337,
+      "audioStart": 73.079,
+      "audio": 15.697
+    },
+    {
+      "id": "s7",
+      "start": 89.196,
+      "duration": 13.69,
+      "audioStart": 89.416,
+      "audio": 13.05
+    },
+    {
+      "id": "s8",
+      "start": 102.886,
+      "duration": 10.764,
+      "audioStart": 103.106,
+      "audio": 10.124
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { films } from "../data/index.mjs";
+import { trackForFilm } from "../data/music.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const LONG = path.resolve(HERE, "..");
@@ -30,7 +31,9 @@ const out = films.map((film) => {
   });
   return {
     id: film.id,
+    series: film.series || "long",
     episode: film.episode,
+    episodeLabel: film.episodeLabel || null,
     title: film.title,
     subtitle: film.subtitle,
     description: film.scenes[0].narr,
@@ -40,10 +43,14 @@ const out = films.map((film) => {
     durationLabel: fmt(timings.total),
     accent: film.accent,
     topic: film.topic,
+    music: trackForFilm(film.id).title,
     chapters
   };
 });
 
+const long = out.filter(function (v) { return v.series === "long"; });
+const deep = out.filter(function (v) { return v.series === "deep"; });
+
 const file = path.join(ROOT, "assets", "js", "long-videos.js");
-fs.writeFileSync(file, "/* Automatisch aus den HyperFrames-Projekten erzeugt. */\nwindow.LONG_VIDEOS = " + JSON.stringify(out, null, 2) + ";\n");
-console.log("wrote", file, out.map((v) => v.id + " " + v.durationLabel).join(", "));
+fs.writeFileSync(file, "/* Automatisch aus den HyperFrames-Projekten erzeugt. */\nwindow.LONG_VIDEOS = " + JSON.stringify(long, null, 2) + ";\nwindow.DEEP_VIDEOS = " + JSON.stringify(deep, null, 2) + ";\n");
+console.log("wrote", file, "lang:", long.length, "deep:", deep.length, out.map((v) => v.id + " " + v.durationLabel).join(", "));

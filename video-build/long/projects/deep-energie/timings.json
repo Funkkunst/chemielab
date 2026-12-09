@@ -1,0 +1,62 @@
+{
+  "film": "deep-energie",
+  "total": 119.503,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 13.179,
+      "audioStart": 0.22,
+      "audio": 12.539
+    },
+    {
+      "id": "s2",
+      "start": 13.179,
+      "duration": 14.433,
+      "audioStart": 13.399,
+      "audio": 13.793
+    },
+    {
+      "id": "s3",
+      "start": 27.612,
+      "duration": 12.854,
+      "audioStart": 27.832,
+      "audio": 12.214
+    },
+    {
+      "id": "s4",
+      "start": 40.466,
+      "duration": 16.987,
+      "audioStart": 40.686,
+      "audio": 16.347
+    },
+    {
+      "id": "s5",
+      "start": 57.453,
+      "duration": 17.219,
+      "audioStart": 57.673,
+      "audio": 16.579
+    },
+    {
+      "id": "s6",
+      "start": 74.672,
+      "duration": 18.473,
+      "audioStart": 74.892,
+      "audio": 17.833
+    },
+    {
+      "id": "s7",
+      "start": 93.145,
+      "duration": 15.408,
+      "audioStart": 93.365,
+      "audio": 14.768
+    },
+    {
+      "id": "s8",
+      "start": 108.553,
+      "duration": 10.95,
+      "audioStart": 108.773,
+      "audio": 10.31
+    }
+  ]
+}

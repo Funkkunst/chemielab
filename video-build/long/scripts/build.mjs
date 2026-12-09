@@ -3,6 +3,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { films } from "../data/index.mjs";
+import { trackForFilm } from "../data/music.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const LONG = path.resolve(HERE, "..");
@@ -460,10 +461,16 @@ em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter
 .title em{font-size:1.04em}
 .hero-stage{flex-direction:row;align-items:center;justify-content:space-between;gap:34px}
 .hero-copy{width:57%}
-.hero-title{font-size:86px;margin:10px 0 18px}
+.hero-title{font-size:80px;margin:10px 0 18px}
 .hero-title .line{display:block}
 .hero-title em{font-size:1.02em;color:var(--lime)}
 .theme-cream .hero-title em,.theme-lime .hero-title em{color:var(--green)}
+.hero-art .transfer{zoom:.62}
+.hero-art .redox-wrap{zoom:.62}
+.hero-art .cell-wrap{zoom:.8}
+.hero-art .alkene-wrap{zoom:.9}
+.hero-art .energy-wrap{zoom:.58}
+.hero-art .electro-wrap{zoom:.75}
 .sub{font-size:22px;line-height:1.45;color:var(--muted);max-width:680px}
 .theme-ink .sub,.theme-green .sub,.theme-violet .sub,.theme-coral .sub,.theme-blue .sub{color:rgba(234,245,236,.72)}
 .theme-lime .sub{color:#4c5128}
@@ -569,6 +576,17 @@ em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter
 .pop{transform-box:fill-box;transform-origin:center}
 
 .pse-wrap{gap:10px}
+.hero-art .pse-main{width:430px;gap:3px}
+.hero-art .pse-groups{font-size:7px;gap:2px}
+.hero-art .pse-groups .tm-label{font-size:6px}
+.hero-art .pse-cells{grid-template-columns:repeat(10,1fr);grid-template-rows:repeat(4,31px);gap:2px}
+.hero-art .pse-cell{font-size:10px;border-radius:5px}
+.hero-art .pse-transition{gap:4px;border-radius:6px}
+.hero-art .pse-transition span{font-size:5.5px}
+.hero-art .tm-grid{gap:3px}
+.hero-art .tm-grid b{width:21px;height:16px;font-size:6.5px;border-radius:4px}
+.hero-art .pse-legend{font-size:6.5px;gap:8px}
+.hero-art .pse-side{font-size:6px}
 .pse-mini{display:flex;gap:8px;align-items:stretch}
 .pse-side{display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);writing-mode:vertical-rl;transform:rotate(180deg);padding:4px 0}
 .pse-main{display:flex;flex-direction:column;gap:7px;width:900px}
@@ -579,7 +597,7 @@ em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter
 .pse-transition span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#7a827a;text-align:center}
 .tm-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
 .tm-grid b{display:grid;place-items:center;width:46px;height:36px;border-radius:6px;background:#e8eef0;border:1px solid rgba(16,22,15,.1);font-family:"Space Grotesk",sans-serif;font-size:13px;color:#4b656b}
-.pse-cell{display:grid;place-items:center;border-radius:8px;background:rgba(255,255,255,.9);border:1px solid rgba(16,22,15,.1);font-family:"Space Grotesk",sans-serif;font-size:21px;font-weight:700;z-index:1}
+.pse-cell{display:grid;place-items:center;border-radius:8px;background:rgba(255,255,255,.9);border:1px solid rgba(16,22,15,.1);font-family:"Space Grotesk",sans-serif;font-size:21px;font-weight:700;z-index:1;color:#10160f}
 .pse-cell.hot{background:var(--lime);border-color:#c3e63c;box-shadow:0 0 0 3px rgba(217,244,92,.4)}
 .pse-legend{display:flex;gap:18px;font-size:10px;color:var(--muted)}
 .pse-legend span{display:inline-flex;align-items:center;gap:5px}
@@ -616,7 +634,7 @@ em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter
 .cl-average small{font-size:10px;color:rgba(234,245,236,.5)}
 
 .transfer{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:22px;position:relative}
-.tr-atom{position:relative;width:170px;height:170px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:2px solid rgba(16,22,15,.18);background:rgba(255,255,255,.8)}
+.tr-atom{position:relative;width:170px;height:170px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:2px solid rgba(16,22,15,.18);background:rgba(255,255,255,.8);color:#10160f}
 .tr-atom.na{box-shadow:inset 0 0 0 16px rgba(224,86,47,.1)}
 .tr-atom.cl{box-shadow:inset 0 0 0 16px rgba(43,70,245,.1)}
 .tr-el{font-family:"Space Grotesk",sans-serif;font-size:40px;font-weight:700;line-height:1}
@@ -657,7 +675,7 @@ em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter
 .m-e{position:absolute;width:19px;height:19px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:6.5px;font-weight:700;border:1px solid #fff;animation:none}
 
 .redox-wrap{flex-direction:row;gap:26px;position:relative;padding-bottom:20px}
-.redox-half{width:180px;height:180px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:2px solid #f0a98f;background:#ffe3d8}
+.redox-half{width:180px;height:180px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:2px solid #f0a98f;background:#ffe3d8;color:#10160f}
 .redox-half.blue{border-color:#a9b9ff;background:#e0e8ff}
 .redox-half b{font-family:"Space Grotesk",sans-serif;font-size:46px;line-height:1}
 .redox-half span{font-size:11px;color:#7a3a22}
@@ -670,6 +688,8 @@ em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter
 .redox-arrow i::after{content:"";position:absolute;right:0;top:-4px;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
 .redox-arrow em{font-size:9px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-style:normal}
 .redox-chips{position:absolute;bottom:-6px;left:0;right:0;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.theme-ink .redox-chips,.theme-green .redox-chips{color:rgba(234,245,236,.62)}
+.theme-ink .redox-arrow em,.theme-green .redox-arrow em{color:rgba(234,245,236,.62)}
 
 .ph-wrap{width:100%;max-width:900px;gap:6px}
 .ph-bar{position:relative;width:100%;height:150px;padding-top:54px}
@@ -776,9 +796,9 @@ function copyDir(src, dst) {
 }
 
 function makeMusic(film, total, out) {
-  const bossa = path.join(LONG, "assets", "bossa-antigua.mp3");
-  const source = fs.existsSync(bossa) ? bossa : path.join(BUILD, "bed.wav");
-  const filter = `afade=t=in:st=0:d=1.5,afade=t=out:st=${(total - 2.2).toFixed(2)}:d=2.2` + (source === bossa ? "" : ",volume=0.9");
+  const track = trackForFilm(film.id);
+  const source = path.join(LONG, "assets", track.file);
+  const filter = `afade=t=in:st=0:d=1.5,afade=t=out:st=${(total - 2.2).toFixed(2)}:d=2.2`;
   execFileSync("ffmpeg", ["-y", "-stream_loop", "-1", "-i", source, "-t", total.toFixed(3), "-af", filter, "-b:a", "128k", out], { stdio: "ignore" });
 }
 
@@ -808,6 +828,12 @@ function buildFilm(film) {
   fs.copyFileSync(path.join(BUILD, "whoosh.mp3"), path.join(dir, "assets", "audio", "whoosh.mp3"));
   makeMusic(film, total, path.join(dir, "assets", "audio", "music.mp3"));
 
+  const hudLabel = film.series === "deep"
+    ? (film.episodeLabel
+        ? "Prüfungstraining · " + film.episodeLabel + " · 16:9"
+        : "Prüfungstraining · " + String(film.episode).padStart(2, "0") + " / 08 · 16:9")
+    : "Lernvideo · Folge " + String(film.episode).padStart(2, "0") + " / 05 · 16:9";
+
   const sections = film.scenes.map((scene, i) => {
     const t = timings[i];
     return `<section class="scene clip theme-${scene.theme}" id="${scene.id}" data-start="${t.start.toFixed(2)}" data-duration="${t.duration.toFixed(2)}" data-track-index="0">
@@ -818,7 +844,7 @@ function buildFilm(film) {
   }).join("\n");
 
   const audio = timings.map((t, i) => `<audio id="vo-${t.id}" src="assets/audio/${t.id}.mp3" data-start="${t.audioStart.toFixed(2)}" data-duration="${t.audio.toFixed(3)}" data-volume="0.9" data-track-index="20"></audio>`).join("\n") +
-    `\n<audio id="music" src="assets/audio/music.mp3" data-start="0" data-duration="${total.toFixed(3)}" data-volume="0.38" data-track-index="30"></audio>` +
+    `\n<audio id="music" src="assets/audio/music.mp3" data-start="0" data-duration="${total.toFixed(3)}" data-volume="${trackForFilm(film.id).mix}" data-track-index="30"></audio>` +
     timings.slice(1).map((t) => `\n<audio id="sw-${t.id}" src="assets/audio/whoosh.mp3" data-start="${Math.max(0, t.start - 0.06).toFixed(2)}" data-duration="0.7" data-volume="0.16" data-track-index="40"></audio>`).join("");
 
   const sceneData = timings.map((t) => ({ id: t.id, start: t.start, dur: t.duration }));
@@ -837,7 +863,7 @@ ${sections}
 ${audio}
   <div class="hud">
     <div class="hud-brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v5l4 8.5A2 2 0 0 1 17.2 20H6.8A2 2 0 0 1 5 16.5L9 8V3z"/><path d="M7.5 14.5h9"/><path d="M10 3h4"/></svg></span><span>ChemieLab</span></div>
-    <div class="hud-label">Lernvideo · Folge ${String(film.episode).padStart(2, "0")} / 05 · 16:9</div>
+    <div class="hud-label">${hudLabel}</div>
     <div class="progress"><i id="progressFill"></i></div>
   </div>
 </div>
@@ -894,3 +920,4 @@ ${audio}
 fs.mkdirSync(PROJECTS, { recursive: true });
 const results = films.map(buildFilm);
 console.log("total", (results.reduce((a, r) => a + r.total, 0) / 60).toFixed(2), "min");
+
