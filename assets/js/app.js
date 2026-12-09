@@ -1071,7 +1071,7 @@
       '<section class="section tight"><div class="container">' +
         '<div class="section-head small"><div><p class="kicker">Lernfilme · 3–4 Minuten</p><h2>Der komplette Stoff, <em>en bloc.</em></h2></div><span class="video-count">' + watchedFilms + " / " + FILMS.length + " gesehen</span></div>" +
         '<div class="film-grid">' + FILMS.map(filmCard).join("") + "</div>" +
-        '<div class="film-info reveal">' + icon("speak") + "<div><b>Echte Videos, kein Mitlesen nötig</b><p>Jede Folge ist ein gerenderter Film mit deutscher Sprecherstimme, Musik, Kapitelmarken und Transkript. Du kannst direkt in ein Kapitel springen – ideal zum Wiederholen vor der Klassenarbeit.</p></div></div>" +
+        '<div class="film-info reveal">' + icon("speak") + "<div><b>Echte Videos, kein Mitlesen nötig</b><p>Jede Folge ist ein gerenderter Film mit deutscher Sprecherstimme, Bossa-Nova-Musik, Kapitelmarken und Transkript. Du kannst direkt in ein Kapitel springen – ideal zum Wiederholen vor der Klassenarbeit.</p><p class=\"music-credit\">Musik: „Bossa Antigua“ – Kevin MacLeod (incompetech.com), CC BY 4.0.</p></div></div>" +
         '<div class="section-head small spaced"><div><p class="kicker">Kurzclips · 60 Sekunden</p><h2>Schnell <em>klick gemacht.</em></h2></div><span class="video-count">' + watchedClips + " / " + D.videos.length + " gesehen</span></div>" +
         '<div class="video-grid large">' + D.videos.map(videoCard).join("") + "</div>" +
         '<div class="video-hint reveal">' + icon("play") + "<div><b>So funktionieren die Kurzclips</b><p>Sie laufen direkt im Browser als animierte Erklärstrecke mit Untertiteln und optionaler Browser-Stimme. Perfekt für den Einstieg – die Langfassung findest du oben.</p></div></div>" +
@@ -1110,6 +1110,7 @@
           "</div>" +
           '<div class="film-about">' +
             '<h2>Worum es geht</h2><p>' + f.description + "</p>" +
+            '<p class="music-credit">Musik: „Bossa Antigua“ von Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700069" target="_blank" rel="noopener">incompetech.com</a>), lizenziert unter <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>' +
             '<div class="film-about-grid">' +
               '<div><span>Klasse</span><b>9 · Gymnasium G9</b></div>' +
               '<div><span>Länge</span><b>' + f.durationLabel + "</b></div>" +

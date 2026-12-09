@@ -34,5 +34,11 @@ lattice, molecule, metal, redox, ph, energy, cell, electrolysis, carbon,
 alkene, alcohol). Der Builder rendert daraus HTML und eine GSAP-Timeline mit
 Reveal-, Pop-, Draw- und Float-Animationen.
 
+## Musik
+
+Die Filme nutzen „Bossa Antigua“ von Kevin MacLeod (incompetech.com),
+CC BY 4.0. Die Datei liegt in `assets/bossa-antigua.mp3` und wird in
+`build.mjs` als Bett-Track unter die Stimme gemischt.
+
 Die Sprechertexte stehen in `narr`; die Szenendauer wird nach der TTS-Erzeugung
 aus der MP3-Länge berechnet.

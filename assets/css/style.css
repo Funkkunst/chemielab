@@ -1730,6 +1730,9 @@ h1 em, h2 em, h3 em { font-family: var(--serif); font-style: italic; font-weight
 .film-about { padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: var(--paper-shadow); }
 .film-about h2 { font-family: var(--display); font-size: 23px; font-weight: 600; letter-spacing: -.025em; margin-bottom: 8px; }
 .film-about > p { font-size: 13.5px; line-height: 1.65; color: var(--ink-2); }
+.music-credit { font-size: 10.5px !important; line-height: 1.55 !important; color: var(--muted) !important; margin-top: 9px; }
+.music-credit a { text-decoration: underline; text-underline-offset: 2px; }
+.music-credit a:hover { color: var(--green); }
 .film-about-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 16px; }
 .film-about-grid > div { padding: 10px 12px; border-radius: 10px; background: var(--surface-2); }
 .film-about-grid span { display: block; font-size: 8.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }

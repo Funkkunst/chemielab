@@ -55,3 +55,9 @@ npx --yes hyperframes@0.10.25 render --quality standard --crf 21 --max-bitrate 4
 ## Hinweis
 
 Die Seiten sind statisch und laufen auf GitHub Pages. Der Fortschritt bleibt ausschließlich im Browser der Nutzerin oder des Nutzers.
+
+## Musik
+
+Die Lernfilme verwenden „Bossa Antigua“ von **Kevin MacLeod** (incompetech.com),
+lizenziert unter [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Die Musik wurde für alle fünf Folgen als leiser Bett-Track unter die Sprecherstimme gemischt.

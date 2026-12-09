@@ -776,8 +776,10 @@ function copyDir(src, dst) {
 }
 
 function makeMusic(film, total, out) {
-  const bed = path.join(BUILD, "bed.wav");
-  execFileSync("ffmpeg", ["-y", "-stream_loop", "-1", "-i", bed, "-t", total.toFixed(3), "-af", `afade=t=in:st=0:d=1.5,afade=t=out:st=${(total - 2.2).toFixed(2)}:d=2.2,volume=0.9`, "-b:a", "96k", out], { stdio: "ignore" });
+  const bossa = path.join(LONG, "assets", "bossa-antigua.mp3");
+  const source = fs.existsSync(bossa) ? bossa : path.join(BUILD, "bed.wav");
+  const filter = `afade=t=in:st=0:d=1.5,afade=t=out:st=${(total - 2.2).toFixed(2)}:d=2.2` + (source === bossa ? "" : ",volume=0.9");
+  execFileSync("ffmpeg", ["-y", "-stream_loop", "-1", "-i", source, "-t", total.toFixed(3), "-af", filter, "-b:a", "128k", out], { stdio: "ignore" });
 }
 
 function buildFilm(film) {
@@ -815,8 +817,8 @@ function buildFilm(film) {
     </section>`;
   }).join("\n");
 
-  const audio = timings.map((t, i) => `<audio id="vo-${t.id}" src="assets/audio/${t.id}.mp3" data-start="${t.audioStart.toFixed(2)}" data-duration="${t.audio.toFixed(3)}" data-volume="1" data-track-index="20"></audio>`).join("\n") +
-    `\n<audio id="music" src="assets/audio/music.mp3" data-start="0" data-duration="${total.toFixed(3)}" data-volume="0.1" data-track-index="30"></audio>` +
+  const audio = timings.map((t, i) => `<audio id="vo-${t.id}" src="assets/audio/${t.id}.mp3" data-start="${t.audioStart.toFixed(2)}" data-duration="${t.audio.toFixed(3)}" data-volume="0.9" data-track-index="20"></audio>`).join("\n") +
+    `\n<audio id="music" src="assets/audio/music.mp3" data-start="0" data-duration="${total.toFixed(3)}" data-volume="0.38" data-track-index="30"></audio>` +
     timings.slice(1).map((t) => `\n<audio id="sw-${t.id}" src="assets/audio/whoosh.mp3" data-start="${Math.max(0, t.start - 0.06).toFixed(2)}" data-duration="0.7" data-volume="0.16" data-track-index="40"></audio>`).join("");
 
   const sceneData = timings.map((t) => ({ id: t.id, start: t.start, dur: t.duration }));
