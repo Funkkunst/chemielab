@@ -84,3 +84,16 @@ node tools/seiten.mjs
 ```
 
 Das Skript aktualisiert auch `sitemap.xml` und die Themenleiste im Footer.
+
+### Arbeitsblätter
+
+Zu jedem Thema gibt es unter `/arbeitsblaetter/` ein Arbeitsblatt mit Lösungen – als Seite zum
+Drucken (Lösungen einblendbar) und als zwei PDFs (Aufgaben, Lösungen). Die Aufgaben stammen aus
+`assets/js/data.js`. Nach Änderungen an den Inhalten neu erzeugen:
+
+```bash
+node tools/arbeitsblaetter.mjs            # braucht Edge oder Chrome für die PDFs
+node tools/arbeitsblaetter.mjs --ohne-pdf # nur die HTML-Seiten
+```
+
+Das Skript ergänzt die Blätter in `sitemap.xml`; `seiten.mjs` lässt diese Einträge stehen.
