@@ -1,0 +1,111 @@
+{
+  "film": "redox",
+  "total": 265.995,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 19.402,
+      "audioStart": 0.22,
+      "audio": 18.762
+    },
+    {
+      "id": "s2",
+      "start": 19.402,
+      "duration": 17.823,
+      "audioStart": 19.622,
+      "audio": 17.183
+    },
+    {
+      "id": "s3",
+      "start": 37.225,
+      "duration": 15.872,
+      "audioStart": 37.445,
+      "audio": 15.232
+    },
+    {
+      "id": "s4",
+      "start": 53.097,
+      "duration": 16.801,
+      "audioStart": 53.317,
+      "audio": 16.161
+    },
+    {
+      "id": "s5",
+      "start": 69.898,
+      "duration": 17.591,
+      "audioStart": 70.118,
+      "audio": 16.951
+    },
+    {
+      "id": "s6",
+      "start": 87.489,
+      "duration": 19.773,
+      "audioStart": 87.709,
+      "audio": 19.133
+    },
+    {
+      "id": "s7",
+      "start": 107.262,
+      "duration": 18.705,
+      "audioStart": 107.482,
+      "audio": 18.065
+    },
+    {
+      "id": "s8",
+      "start": 125.967,
+      "duration": 21.724,
+      "audioStart": 126.187,
+      "audio": 21.084
+    },
+    {
+      "id": "s9",
+      "start": 147.691,
+      "duration": 18.798,
+      "audioStart": 147.911,
+      "audio": 18.158
+    },
+    {
+      "id": "s10",
+      "start": 166.489,
+      "duration": 17.498,
+      "audioStart": 166.709,
+      "audio": 16.858
+    },
+    {
+      "id": "s11",
+      "start": 183.987,
+      "duration": 15.733,
+      "audioStart": 184.207,
+      "audio": 15.093
+    },
+    {
+      "id": "s12",
+      "start": 199.72,
+      "duration": 18.473,
+      "audioStart": 199.94,
+      "audio": 17.833
+    },
+    {
+      "id": "s13",
+      "start": 218.193,
+      "duration": 16.755,
+      "audioStart": 218.413,
+      "audio": 16.115
+    },
+    {
+      "id": "s14",
+      "start": 234.948,
+      "duration": 18.426,
+      "audioStart": 235.168,
+      "audio": 17.786
+    },
+    {
+      "id": "s15",
+      "start": 253.374,
+      "duration": 12.621,
+      "audioStart": 253.594,
+      "audio": 11.981
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.claude/
+.hyperframes/
+renders/
+video-build/long/build/
+video-build/long/projects/*/assets/

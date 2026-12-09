@@ -1,0 +1,104 @@
+{
+  "film": "saeuren",
+  "total": 259.502,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 20.702,
+      "audioStart": 0.22,
+      "audio": 20.062
+    },
+    {
+      "id": "s2",
+      "start": 20.702,
+      "duration": 20.052,
+      "audioStart": 20.922,
+      "audio": 19.412
+    },
+    {
+      "id": "s3",
+      "start": 40.754,
+      "duration": 17.033,
+      "audioStart": 40.974,
+      "audio": 16.393
+    },
+    {
+      "id": "s4",
+      "start": 57.787,
+      "duration": 20.47,
+      "audioStart": 58.007,
+      "audio": 19.83
+    },
+    {
+      "id": "s5",
+      "start": 78.257,
+      "duration": 19.587,
+      "audioStart": 78.477,
+      "audio": 18.947
+    },
+    {
+      "id": "s6",
+      "start": 97.844,
+      "duration": 18.426,
+      "audioStart": 98.064,
+      "audio": 17.786
+    },
+    {
+      "id": "s7",
+      "start": 116.27,
+      "duration": 20.423,
+      "audioStart": 116.49,
+      "audio": 19.783
+    },
+    {
+      "id": "s8",
+      "start": 136.693,
+      "duration": 20.609,
+      "audioStart": 136.913,
+      "audio": 19.969
+    },
+    {
+      "id": "s9",
+      "start": 157.302,
+      "duration": 20.47,
+      "audioStart": 157.522,
+      "audio": 19.83
+    },
+    {
+      "id": "s10",
+      "start": 177.772,
+      "duration": 17.033,
+      "audioStart": 177.992,
+      "audio": 16.393
+    },
+    {
+      "id": "s11",
+      "start": 194.805,
+      "duration": 17.219,
+      "audioStart": 195.025,
+      "audio": 16.579
+    },
+    {
+      "id": "s12",
+      "start": 212.024,
+      "duration": 16.337,
+      "audioStart": 212.244,
+      "audio": 15.697
+    },
+    {
+      "id": "s13",
+      "start": 228.361,
+      "duration": 16.337,
+      "audioStart": 228.581,
+      "audio": 15.697
+    },
+    {
+      "id": "s14",
+      "start": 244.698,
+      "duration": 14.804,
+      "audioStart": 244.918,
+      "audio": 14.164
+    }
+  ]
+}
