@@ -70,3 +70,17 @@ Die Tracks werden je Folge passend rotiert und als leiser Bett-Track unter die
 Sprecherstimme gemischt. „Bossa Antigua“ läuft nur in Folge 01 (Atombau), alle
 weiteren Folgen nutzen „BossaBossa“ oder „Casa Bossa Nova“. Die Attribution
 steht auf jeder Filmseite.
+
+## Unterseiten für Google
+
+Jedes Thema, jede Lektion und jeder Film hat zusätzlich eine eigene Seite (z. B. `/redox/`,
+`/redox/oxidationszahlen/`, `/film/deep-redox/`), damit Suchmaschinen sie einzeln finden.
+Die Seiten enthalten den fertig gerenderten Inhalt und starten dann die normale App.
+
+**Nach jeder Änderung an Inhalten oder an `index.html` neu erzeugen:**
+
+```bash
+node tools/seiten.mjs
+```
+
+Das Skript aktualisiert auch `sitemap.xml` und die Themenleiste im Footer.
