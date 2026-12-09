@@ -24,6 +24,16 @@ assets/videos/              # gerenderte MP4s + Poster
 video-build/long/           # HyperFrames-Projekte, Drehbücher, TTS-Skripte
 ```
 
+## Lokal ansehen
+
+```bash
+node serve.mjs
+# http://localhost:5504
+```
+
+Der kleine Server unterstützt HTTP-Range-Requests, damit die Lernfilme im Browser
+spulen und kapitelweise springen können.
+
 ## Videos neu bauen
 
 Voraussetzungen: Node.js, ffmpeg/ffprobe, `ELEVENLABS_API_KEY` in `../Film/.env`.

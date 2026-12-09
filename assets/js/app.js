@@ -332,7 +332,7 @@
     shells.forEach(function (n, idx) {
       const r = radii[idx];
       if (!r) return;
-      out += '<circle cx="' + c + '" cy="' + c + '" r="' + r + '" fill="none" stroke="#b9c6bb" stroke-width="1.2" stroke-dasharray="2 5"/>';
+      out += '<circle cx="' + c + '" cy="' + c + '" r="' + r + '" fill="none" stroke="#9db0a2" stroke-width="1.5" stroke-dasharray="2 5"/>';
       for (let i = 0; i < n; i++) {
         const ang = (Math.PI * 2 / n) * i - Math.PI / 2 + idx * 0.4;
         const ex = c + Math.cos(ang) * r;
@@ -699,10 +699,10 @@
       '<div class="hero-copy">' +
         '<p class="eyebrow"><span class="pulse-dot"></span> Klasse 9 · Gymnasium G9 · Chemie</p>' +
         "<h1>Chemie verstehen,<br><em>nicht auswendig lernen.</em></h1>" +
-        '<p class="lead">Der komplette Stoff der 9. Klasse – Atombau, Bindungen, Redox, Säuren &amp; Basen, Organik und Mol. Mit Erklärseiten, Lernvideos, interaktivem Periodensystem und Experimentlabor.</p>' +
+        '<p class="lead">Der komplette Stoff der 9. Klasse – Atombau, Bindungen, Redox, Säuren &amp; Basen, Organik und Mol. Mit Erklärseiten, Lernfilmen, interaktivem Periodensystem und Experimentlabor.</p>' +
         '<div class="hero-cta">' +
           '<a class="btn btn-primary" href="#/themen">Lernpfad starten ' + icon("arrow") + "</a>" +
-          '<a class="btn btn-ghost" href="#/videos">' + icon("play") + " Lernvideos ansehen</a>" +
+          '<a class="btn btn-ghost" href="#/videos">' + icon("play") + " Lernfilme ansehen</a>" +
         "</div>" +
         '<div class="hero-stats">' +
           '<span><b data-count="' + lessonsCount + '">0</b> Lektionen</span>' +
